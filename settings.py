@@ -113,9 +113,9 @@ TOP_CONF_MIN    = 0.68
 
 # ── Martingale ────────────────────────────────────────────────────
 FIRST_STAKE         = 0.35
-MARTINGALE_FACTOR   = 1.89
-MARTINGALE_AFTER    = 2
-MARTINGALE_MAX_STEP = 3
+MARTINGALE_FACTOR   = 1.96
+MARTINGALE_AFTER    = 1
+MARTINGALE_MAX_STEP = 4
 
 # ── Risk ──────────────────────────────────────────────────────────
 TARGET_PROFIT   = 10.0
